@@ -1,0 +1,22 @@
+{
+  "name": "auth-service-aa5-ev01",
+  "version": "1.0.0",
+  "description": "Servicio de registro e inicio de sesión con validaciones y BCrypt (SENA GA7-220501096-AA5-EV01)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/auth.test.js"
+  },
+  "keywords": [
+    "auth",
+    "express",
+    "bcrypt",
+    "sena"
+  ],
+  "author": "Daniel Diaz",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2"
+  }
+}
